@@ -1,0 +1,6 @@
+id,Product,Category,Selling_Price,Unit_Cost,Stock,Unit_Profit,Profit_Margin,Potential_Revenue,Stock_Cost,Potential_Profit
+1,Wireless Headphones,Electronics,650.0,350.0,15,300.0,46.15,9750.0,5250.0,4500.0
+2,Phone Case,Accessories,150.0,60.0,20,90.0,60.0,3000.0,1200.0,1800.0
+3,USB Cable,Accessories,100.0,35.0,30,65.0,65.0,3000.0,1050.0,1950.0
+4,Laptop,Computers,15000.0,12000.0,5,3000.0,20.0,75000.0,60000.0,15000.0
+5,Smart Watch,Electronics,1200.0,750.0,8,450.0,37.5,9600.0,6000.0,3600.0
